@@ -224,8 +224,8 @@ const FUEL_DATA = {
     {
       "name": "Bengaluru",
       "state": "Karnataka",
-      "p": 111.68,
-      "d": 99.56,
+      "p": 110.82,
+      "d": 98.77,
       "lpg": 944.5,
       "cng": 99,
       "la": 12.97,
@@ -240,7 +240,7 @@ const FUEL_DATA = {
       "p": 107.76,
       "d": 99.55,
       "lpg": 957.5,
-      "cng": 99.5,
+      "cng": 101.5,
       "la": 13.08,
       "lo": 80.27,
       "goodreturns_url": "https://www.goodreturns.in/petrol-price-in-chennai.html",
@@ -320,14 +320,14 @@ const FUEL_DATA = {
       96.48
     ],
     "days": [
-      "Tue",
       "Wed",
       "Thu",
       "Fri",
       "Sat",
       "Sun",
-      "Mon"
+      "Mon",
+      "Tue"
     ]
   },
-  "updatedAt": "2026-11-30T09:31:01.769Z"
+  "updatedAt": "2026-12-01T17:03:42.258Z"
 };
