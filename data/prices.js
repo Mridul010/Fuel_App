@@ -320,14 +320,14 @@ const FUEL_DATA = {
       96.48
     ],
     "days": [
-      "Thu",
       "Fri",
       "Sat",
       "Sun",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Fri"
     ]
   },
-  "updatedAt": "2026-12-02T22:26:30.619Z"
+  "updatedAt": "2026-12-04T01:47:44.919Z"
 };
