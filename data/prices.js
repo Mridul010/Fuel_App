@@ -224,8 +224,8 @@ const FUEL_DATA = {
     {
       "name": "Bengaluru",
       "state": "Karnataka",
-      "p": 110.82,
-      "d": 98.77,
+      "p": 111.68,
+      "d": 99.56,
       "lpg": 944.5,
       "cng": 99,
       "la": 12.97,
@@ -320,14 +320,14 @@ const FUEL_DATA = {
       96.48
     ],
     "days": [
-      "Wed",
       "Fri",
       "Sat",
       "Sun",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Thu"
     ]
   },
-  "updatedAt": "2026-12-09T12:23:40.308Z"
+  "updatedAt": "2026-12-10T15:05:24.601Z"
 };
