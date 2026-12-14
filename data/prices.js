@@ -201,7 +201,7 @@ const FUEL_DATA = {
       "p": 110.1,
       "d": 98.03,
       "lpg": 949.5,
-      "cng": 98.5,
+      "cng": 99.5,
       "la": 12.87,
       "lo": 74.84,
       "goodreturns_url": "https://www.goodreturns.in/petrol-price-in-dakshina-kannada.html",
@@ -227,7 +227,7 @@ const FUEL_DATA = {
       "p": 111.68,
       "d": 99.56,
       "lpg": 944.5,
-      "cng": 99,
+      "cng": 99.5,
       "la": 12.97,
       "lo": 77.59,
       "goodreturns_url": "https://www.goodreturns.in/petrol-price-in-bangalore.html",
@@ -320,14 +320,14 @@ const FUEL_DATA = {
       96.48
     ],
     "days": [
-      "Mon",
       "Tue",
       "Wed",
       "Thu",
       "Fri",
       "Sat",
-      "Sun"
+      "Sun",
+      "Mon"
     ]
   },
-  "updatedAt": "2026-12-13T14:11:38.802Z"
+  "updatedAt": "2026-12-14T15:18:59.361Z"
 };
