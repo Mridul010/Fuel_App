@@ -185,8 +185,8 @@ const FUEL_DATA = {
     {
       "name": "Mahe",
       "state": "Puducherry",
-      "p": 103.58,
-      "d": 93.79,
+      "p": 101.35,
+      "d": 91.27,
       "lpg": 802.5,
       "cng": 105,
       "la": 11.7,
@@ -320,14 +320,14 @@ const FUEL_DATA = {
       96.48
     ],
     "days": [
-      "Tue",
       "Wed",
       "Thu",
       "Fri",
       "Sat",
       "Sun",
-      "Mon"
+      "Mon",
+      "Tue"
     ]
   },
-  "updatedAt": "2026-12-28T07:47:33.232Z"
+  "updatedAt": "2026-12-29T07:55:32.015Z"
 };
