@@ -224,8 +224,8 @@ const FUEL_DATA = {
     {
       "name": "Bengaluru",
       "state": "Karnataka",
-      "p": 111.68,
-      "d": 99.56,
+      "p": 110.82,
+      "d": 98.77,
       "lpg": 944.5,
       "cng": 99.5,
       "la": 12.97,
@@ -279,7 +279,7 @@ const FUEL_DATA = {
       "p": 113.51,
       "d": 99.82,
       "lpg": 968,
-      "cng": 103,
+      "cng": 93.5,
       "la": 22.57,
       "lo": 88.36,
       "goodreturns_url": "https://www.goodreturns.in/petrol-price-in-kolkata.html",
@@ -320,14 +320,14 @@ const FUEL_DATA = {
       96.48
     ],
     "days": [
-      "Thu",
       "Fri",
       "Sat",
       "Sun",
       "Mon",
       "Tue",
-      "Wed"
+      "Wed",
+      "Thu"
     ]
   },
-  "updatedAt": "2026-12-30T07:40:19.669Z"
+  "updatedAt": "2026-12-31T07:44:31.672Z"
 };
