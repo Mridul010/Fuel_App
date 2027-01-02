@@ -68,8 +68,8 @@ const FUEL_DATA = {
     {
       "name": "Idukki",
       "state": "Kerala",
-      "p": 115.33,
-      "d": 104.06,
+      "p": 115.52,
+      "d": 104.17,
       "lpg": 949,
       "cng": 77.09,
       "la": 9.85,
@@ -146,8 +146,8 @@ const FUEL_DATA = {
     {
       "name": "Wayanad",
       "state": "Kerala",
-      "p": 115.01,
-      "d": 103.76,
+      "p": 115.1,
+      "d": 103.82,
       "lpg": 955.5,
       "cng": 105,
       "la": 11.68,
@@ -263,7 +263,7 @@ const FUEL_DATA = {
     {
       "name": "Mumbai",
       "state": "Maharashtra",
-      "p": 111.18,
+      "p": 111.21,
       "d": 97.83,
       "lpg": 941.5,
       "cng": 91.5,
@@ -279,7 +279,7 @@ const FUEL_DATA = {
       "p": 113.51,
       "d": 99.82,
       "lpg": 968,
-      "cng": 93.5,
+      "cng": 105,
       "la": 22.57,
       "lo": 88.36,
       "goodreturns_url": "https://www.goodreturns.in/petrol-price-in-kolkata.html",
@@ -292,7 +292,7 @@ const FUEL_DATA = {
       "p": 116.15,
       "d": 104.23,
       "lpg": 994,
-      "cng": 115,
+      "cng": 116.5,
       "la": 17.38,
       "lo": 78.47,
       "goodreturns_url": "https://www.goodreturns.in/petrol-price-in-hyderabad.html",
@@ -320,14 +320,14 @@ const FUEL_DATA = {
       96.48
     ],
     "days": [
-      "Sat",
       "Sun",
       "Mon",
       "Tue",
       "Wed",
       "Thu",
-      "Fri"
+      "Fri",
+      "Sat"
     ]
   },
-  "updatedAt": "2027-01-01T07:54:15.835Z"
+  "updatedAt": "2027-01-02T07:33:41.061Z"
 };
